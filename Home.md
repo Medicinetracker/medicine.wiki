@@ -1,0 +1,72 @@
+Welcome to the medicine wiki!
+@import url(https://fonts.googleapis.com/css?family=Roboto:300);
+/*@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&family=Montserrat&display=swap');*/
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 10px;
+}
+
+.success-message {
+  font-family: "Roboto", sans-serif;
+  background-color: #3f89f8;
+  padding: 15px;
+  color: white;
+}
+
+.form-field {
+  margin: 10px 0 10px 0;
+  padding: 15px;
+  font-size: 16px;
+  border: 0;
+  font-family: "Roboto", sans-serif;
+  border-radius: .25rem;
+  background: #f2f2f2;
+}
+.form-control{
+  margin: 10px 0 6px 0;
+  padding: 14px;
+  font-size: 16px;
+  border: 0;
+  font-family: "Roboto", sans-serif;
+  border-radius: .25rem;
+  background: #f2f2f2;
+}
+
+.form-select-lg{
+  margin: 10px 0 6px 0;
+  padding: 14px;
+  font-size: 16px;
+  border: 0;
+  font-family: "Roboto", sans-serif;
+  border-radius: .25rem;
+  background: #f2f2f2;
+}
+
+span {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+input {
+  background: #f2f2f2;
+}
+.error {
+  border-style: solid;
+  border: 2px solid #ffa4a4;
+}
+
+button {
+  background: #ff8400;
+  color:#131313;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: .25rem;
+}
+
+button:disabled {
+  cursor: default;
+}
